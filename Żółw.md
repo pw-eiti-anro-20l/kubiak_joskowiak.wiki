@@ -22,8 +22,8 @@ Pakiet po pobraniu wymaga zastosowania komendy `catkin_make` w folderze główny
 ## Parametry
 
 Kody klawiszy zadających odpowiednio w układzie współrzędnych związanym z żółwiem ruch (domyślne wartości w nawiasach):
-* `/keycode_B` (`s`) - do tyłu
 * `/keycode_F` (`w`) - do przodu
+* `/keycode_B` (`s`) - do tyłu
 * `/keycode_L` (`a`) - obrotowy w lewo
 * `/keycode_R` (`d`) - obrotowy w prawo
 
