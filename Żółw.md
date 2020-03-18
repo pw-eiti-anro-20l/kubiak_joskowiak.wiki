@@ -22,15 +22,15 @@ Pakiet po pobraniu wymaga zastosowania komendy `catkin_make` w folderze główny
 ## Parametry
 
 Kody klawiszy zadających odpowiednio w układzie współrzędnych związanym z żółwiem ruch (domyślne wartości w nawiasach):
-* `/keycode_B` (`g`) - do tyłu
-* `/keycode_F` (`t`) - do przodu
-* `/keycode_L` (`f`) - obrotowy w lewo
-* `/keycode_R` (`h`) - obrotowy w prawo
+* `/keycode_B` (`s`) - do tyłu
+* `/keycode_F` (`w`) - do przodu
+* `/keycode_L` (`a`) - obrotowy w lewo
+* `/keycode_R` (`d`) - obrotowy w prawo
 
 Kody działają na zasadzie:
 * klawisz `w` -> kod `w`
 * klawisz `f` -> kod `f`
 
-Możliwe jest też przypisanie używając wartości liczbowych, ale jest niezalecane ze względu na mniejszą przejrzystość
+Kody można zmieniać w pliku .launch, lub jeśli się usunie z niego cztery pierwsze komendy albo uruchamia sam plik turtle_wasd_op, bezpośrednio w serwerze parametrów.
 
 
