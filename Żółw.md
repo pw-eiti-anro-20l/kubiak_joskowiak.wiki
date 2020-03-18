@@ -31,6 +31,6 @@ Kody działają na zasadzie:
 * klawisz `w` -> kod `w`
 * klawisz `f` -> kod `f`
 
-Kody można zmieniać w pliku .launch, lub jeśli się usunie z niego cztery pierwsze komendy albo uruchamia sam plik turtle_wasd_op, bezpośrednio w serwerze parametrów.
-
+Kody można zmieniać w pliku .launch.
+Można zrobić to też bezpośrednio w serwerze parametrów po uprzednim usunięciu odpowiednich linijek z pliku .launch, lub przy uruchamianiu turtle_wasd_op niezależnie.
 
