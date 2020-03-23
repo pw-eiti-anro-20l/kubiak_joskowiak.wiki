@@ -32,5 +32,5 @@ Kody działają na zasadzie:
 * klawisz `f` -> kod `f`
 
 Kody można zmieniać w pliku .launch.
-Można zrobić to też bezpośrednio w serwerze parametrów po uprzednim usunięciu odpowiednich linijek z pliku .launch, lub przy uruchamianiu turtle_wasd_op niezależnie.
+Można zrobić to też bezpośrednio w serwerze parametrów po uprzednim usunięciu odpowiednich linijek z pliku .launch, lub przy uruchamianiu turtle_wasd_op poleceniem rosrun niezależnie.
 
