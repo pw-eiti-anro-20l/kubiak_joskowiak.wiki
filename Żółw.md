@@ -19,7 +19,7 @@ Pakiet po pobraniu wymaga zastosowania komendy `catkin_make` w folderze główny
 * `/sim` - symulator żółwia
   * subskrybuje: `turtle1/cmd_vel`
 
-![](https://i.imgur.com/3J3N9K5.png)
+![Schemat komunikacji](https://i.imgur.com/3J3N9K5.png)
 
 ## Parametry
 
