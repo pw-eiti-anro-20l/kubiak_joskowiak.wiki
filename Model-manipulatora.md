@@ -28,6 +28,11 @@ Aby uruchomić model bez ruchomych stawów:
 
 ## Schematy komunikacji
 
-![Imgur](https://i.imgur.com/jjIuXLL.png)
+### Komunikacja przy nieruchomych stawach
 
 ![Imgur](https://i.imgur.com/0hKzGYq.png)
+
+### Komunikacja przy ruchomych stawach
+
+![Imgur](https://i.imgur.com/jjIuXLL.png)
+
