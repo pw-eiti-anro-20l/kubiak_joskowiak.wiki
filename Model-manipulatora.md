@@ -8,5 +8,7 @@ Model wykonany na podstawie tabeli parametrów DH
 |0|d_2|pi/2|pi/2|
 |0|d_3|0|0|
 
+I następującej kolejności operacji
+
 ![Imgur](https://i.imgur.com/CwB814V.png)
 
