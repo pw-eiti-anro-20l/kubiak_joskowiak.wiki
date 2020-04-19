@@ -14,8 +14,11 @@ I następującej kolejności operacji
 
 ## Uruchamianie
 
-Aby uruchomić model z ruchomymi stawami należy użyć komendy `roslaunch project2_dhmanip runrviz.launch`, a następnie `roslaunch project2_dhmanip manip.launch`.
+Aby uruchomić model z ruchomymi stawami należy użyć komendy 
+-`roslaunch project2_dhmanip runrviz.launch`, a następnie
+-`roslaunch project2_dhmanip manip.launch`.
 
-Aby uruchomić model bez ruchomych stawów: `roslaunch project2_dhmanip runrviz.launch model:="$(find project2_dhmanip)/urdf/manip_fixed.urdf"`
+Aby uruchomić model bez ruchomych stawów: 
+-`roslaunch project2_dhmanip runrviz.launch model:="$(find project2_dhmanip)/urdf/manip_fixed.urdf"`
 
 
