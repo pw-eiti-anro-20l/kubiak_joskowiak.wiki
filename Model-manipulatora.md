@@ -1,4 +1,4 @@
-# Model manipulatora
+## Model manipulatora
 
 Model wykonany na podstawie tabeli parametrów DH
 
@@ -11,4 +11,11 @@ Model wykonany na podstawie tabeli parametrów DH
 I następującej kolejności operacji
 
 ![Imgur](https://i.imgur.com/CwB814V.png)
+
+## Uruchamianie
+
+Aby uruchomić model z ruchomymi stawami należy użyć komendy `roslaunch project2_dhmanip runrviz.launch', a następnie `roslaunch project2_dhmanip manip.launch'.
+
+Aby uruchomić model bez ruchomych stawów: 'roslaunch project2_dhmanip runrviz.launch model:="$(find project2_dhmanip)/urdf/manip_fixed.urdf"'
+
 
