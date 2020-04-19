@@ -26,4 +26,8 @@ Aby uruchomić model bez ruchomych stawów:
 
 `roslaunch project2_dhmanip runrviz.launch model:="$(find project2_dhmanip)/urdf/manip_fixed.urdf"`
 
+## Schematy komunikacji
 
+![Imgur](https://i.imgur.com/jjIuXLL.png)
+
+![Imgur](https://i.imgur.com/0hKzGYq.png)
