@@ -26,6 +26,23 @@ Aby uruchomić model bez ruchomych stawów:
 
 `roslaunch project2_dhmanip runrviz.launch model:="[path to kubiak_joskowiak]/project2_dhmanip/urdf/manip_fixed.urdf"`
 
+### Parametry
+
+Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać następujące parametry, np.
+`roslaunch project2_dhmanip runrviz.launch d1:=0.5 d3:=0.3`
+
+- `d1`, domyślna wartość `0.2` 
+- `d2`, domyślna wartość `0.2` 
+- `d3`, domyślna wartość `0.2`
+- `base_diam`, domyślna wartość `0.4`
+- `base_height`, domyślna wartość `0.1` 
+- `link_diam`, domyślna wartość `0.05
+- `tool_length`, domyślna wartość `0.05`
+
+
+
+
+
 ## Schematy komunikacji
 
 ### Komunikacja przy nieruchomych stawach
