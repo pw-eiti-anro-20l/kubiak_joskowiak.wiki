@@ -28,16 +28,18 @@ Aby uruchomić model bez ruchomych stawów:
 
 ### Parametry
 
-Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać następujące parametry, np.
+Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać parametry opisujące wymiary robota, np.
 `roslaunch project2_dhmanip runrviz.launch d1:=0.5 d3:=0.3`
 
-- `d1`, domyślna wartość `0.2` 
-- `d2`, domyślna wartość `0.2` 
-- `d3`, domyślna wartość `0.2`
-- `base_diam`, domyślna wartość `0.4`
-- `base_height`, domyślna wartość `0.1` 
-- `link_diam`, domyślna wartość `0.05`
-- `tool_length`, domyślna wartość `0.05`
+Pełna lista parametrów:
+
+- `d1`, domyślna wartość `0.2` - długość 1. członu
+- `d2`, domyślna wartość `0.2` - długośc 2. członu
+- `d3`, domyślna wartość `0.2` - długość 3. członu
+- `base_diam`, domyślna wartość `0.4` - średnica podstawy
+- `base_height`, domyślna wartość `0.1` - wysokość podstawy
+- `link_diam`, domyślna wartość `0.05` - średnica członu
+- `tool_length`, domyślna wartość `0.05` - długość narzędzia na końcu manipulatora
 
 
 
