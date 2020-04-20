@@ -36,7 +36,7 @@ Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać nastę
 - `d3`, domyślna wartość `0.2`
 - `base_diam`, domyślna wartość `0.4`
 - `base_height`, domyślna wartość `0.1` 
-- `link_diam`, domyślna wartość `0.05
+- `link_diam`, domyślna wartość `0.05`
 - `tool_length`, domyślna wartość `0.05`
 
 
