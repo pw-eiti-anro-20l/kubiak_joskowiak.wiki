@@ -11,8 +11,8 @@ Aby uruchomić model należy użyć komendy
 
 ### Parametry
 
-Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać parametry opisujące wymiary robota, np.
-`roslaunch project2_dhmanip runrviz.launch d1:=0.5 d3:=0.3`
+Przy uruchamianiu pliku `full.launch`, można na końcu komendy dodać parametry opisujące wymiary robota, np.
+`roslaunch project3_dkin full.launch d1:=0.5 d3:=0.3`
 
 Pełna lista parametrów:
 
@@ -27,6 +27,7 @@ Pełna lista parametrów:
 ## Schemat komunikacji
 
 Rviz czyta równierz oba tematy '/*/Marker', co z jakiegoś powodu na grafie jest niewidoczne.
+
 ![Imgur](https://imgur.com/6B0n15S.png)
 
 ## Testy
