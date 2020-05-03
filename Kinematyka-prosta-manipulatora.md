@@ -31,5 +31,6 @@ Rviz czyta równierz oba tematy '/*/Marker', co z jakiegoś powodu na grafie jes
 
 ## Testy
 
-Testy przedstawiono w formie nagrania.
-[![Video](https://img.youtube.com/vi/BdZyhqIsbzI/0.jpg)](https://youtu.be/BdZyhqIsbzI)
+Testy przedstawiono w formie wideo.
+
+[![Video missing?](https://img.youtube.com/vi/BdZyhqIsbzI/0.jpg)](https://youtu.be/BdZyhqIsbzI)
