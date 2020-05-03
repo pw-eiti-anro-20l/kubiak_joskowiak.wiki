@@ -31,3 +31,5 @@ Rviz czyta równierz oba tematy '/*/Marker', co z jakiegoś powodu na grafie jes
 
 ## Testy
 
+Testy przedstawiono w formie nagrania.
+
