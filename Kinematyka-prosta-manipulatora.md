@@ -1,1 +1,30 @@
-da
+## Wstęp
+
+W zadaniu należało stworzyć dwa programy do rozwiązywania kinematyki prostej robota z poprzedniego zadania, jeden przy użyciu macierzy przekształceń jednorodnych i jeden przy użyciu łańcucha kinematycznego z modułu ros kdl.
+Pierwszy z tych solverów w rviz-ie jest reprezentowany przez zieloną kostkę a drugi przez czerwoną kulę.
+
+## Uruchamianie
+
+Aby uruchomić model należy użyć komendy
+
+`roslaunch project3_dkin full.launch`
+
+### Parametry
+
+Przy uruchamianiu pliku `runrviz.launch`, można na końcu komendy dodać parametry opisujące wymiary robota, np.
+`roslaunch project2_dhmanip runrviz.launch d1:=0.5 d3:=0.3`
+
+Pełna lista parametrów:
+
+- `d1`, domyślna wartość `0.2` - długość 1. członu
+- `d2`, domyślna wartość `0.2` - długośc 2. członu
+- `d3`, domyślna wartość `0.2` - długość 3. członu
+- `base_diam`, domyślna wartość `0.4` - średnica podstawy
+- `base_height`, domyślna wartość `0.1` - wysokość podstawy
+- `link_diam`, domyślna wartość `0.05` - średnica członu
+- `tool_length`, domyślna wartość `0.05` - długość narzędzia na końcu manipulatora
+
+## Schematy komunikacji
+
+## Testy
+
