@@ -26,7 +26,7 @@ Pełna lista parametrów:
 
 ## Schemat komunikacji
 
-Rviz czyta równierz oba tematy '/*/Marker', co z jakiegoś powodu na grafie jest niewidoczne.
+Rviz czyta równierz oba tematy '/*/marker', co z jakiegoś powodu na grafie jest niewidoczne.
 
 ![Imgur](https://imgur.com/6B0n15S.png)
 
