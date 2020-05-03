@@ -24,7 +24,7 @@ Pełna lista parametrów:
 - `link_diam`, domyślna wartość `0.05` - średnica członu
 - `tool_length`, domyślna wartość `0.05` - długość narzędzia na końcu manipulatora
 
-## Schematy komunikacji
+## Schemat komunikacji
 
 Rviz czyta równierz oba tematy '/*/Marker', co z jakiegoś powodu na grafie jest niewidoczne.
 ![Imgur](https://imgur.com/6B0n15S.png)
