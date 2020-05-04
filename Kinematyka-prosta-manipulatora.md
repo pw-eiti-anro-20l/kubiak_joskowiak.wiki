@@ -39,4 +39,22 @@ Zielona kostka to wersja bez kdl, czerwona kulka to wersja z kdl.
 
 Zgłaszanie błędu przy przekroczeniu ruchomości stawu. Analogicznie dla pozostałych stawów.
 
-[!Image missing?](https://imgur.com/a/rzFJXzF.jpg)
+![Image missing?](https://imgur.com/a/rzFJXzF.png)
+
+### Wykres orientacji końcówki manipulatora
+Orientacja jest stała, ponieważ wszystkie stawy są translacyjne
+![Imgur](https://i.imgur.com/bZlC4KY.png)
+
+### Pozycje x, y, z
+
+Dla obu tematów `kdl_dkin/pose` i `nonkdl_dkin/pose` pozycje na odpowiednich współrzędnych się pokrywają
+
+#### Pozycja x
+![Imgur](https://i.imgur.com/6M3qQOL.png)
+
+#### Pozycja y
+![Imgur](https://i.imgur.com/0REpHw0.png)
+
+#### Pozycja z
+![Imgur](https://i.imgur.com/BL5yakr.png)
+
