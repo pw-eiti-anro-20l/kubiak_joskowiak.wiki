@@ -1,7 +1,7 @@
 ## Wstęp
 
 W zadaniu należało stworzyć dwa programy do rozwiązywania kinematyki prostej robota z poprzedniego zadania, jeden przy użyciu macierzy przekształceń jednorodnych i jeden przy użyciu łańcucha kinematycznego z modułu ros kdl.
-Pierwszy z tych solverów w rviz-ie jest reprezentowany przez zieloną kostkę a drugi przez czerwoną kulę.
+Pierwszy z tych solverów w rviz-ie jest reprezentowany przez zieloną kostkę a drugi przez czerwoną kulę. Solvery przestają publikować nowe pozycje i zgłaszają błąd w przypadku przekroczenia ruchomości stawu.
 
 ## Uruchamianie
 
@@ -36,3 +36,7 @@ Testy przedstawiono w formie wideo.
 Zielona kostka to wersja bez kdl, czerwona kulka to wersja z kdl.
 
 [![Video missing?](https://img.youtube.com/vi/BdZyhqIsbzI/0.jpg)](https://youtu.be/BdZyhqIsbzI)
+
+Zgłaszanie błędu przy przekroczeniu ruchomości stawu. Analogicznie dla pozostałych stawów.
+
+[!Image missing?](https://imgur.com/a/rzFJXzF.jpg)
