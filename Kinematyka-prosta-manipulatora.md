@@ -39,7 +39,7 @@ Zielona kostka to wersja bez kdl, czerwona kulka to wersja z kdl.
 
 Zgłaszanie błędu przy przekroczeniu ruchomości stawu. Analogicznie dla pozostałych stawów.
 
-![Image missing?](https://imgur.com/a/rzFJXzF.png)
+![Image missing?](https://imgur.com/a/rzFJXzF.jpg)
 
 ### Wykres orientacji końcówki manipulatora
 Orientacja jest stała, ponieważ wszystkie stawy są translacyjne
