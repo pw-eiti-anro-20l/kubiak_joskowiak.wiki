@@ -33,5 +33,6 @@ Rviz czyta równierz oba tematy '/*kdl_dkin/marker', co z jakiegoś powodu na gr
 ## Testy
 
 Testy przedstawiono w formie wideo.
+Zielona kostka to wersja bez kdl, czerwona kulka to wersja z kdl.
 
 [![Video missing?](https://img.youtube.com/vi/BdZyhqIsbzI/0.jpg)](https://youtu.be/BdZyhqIsbzI)
