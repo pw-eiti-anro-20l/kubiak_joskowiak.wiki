@@ -65,16 +65,20 @@ węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, publikuje
 ### Węzeł `jint`, interpolacja wielomianowa
 ![Imgur](https://i.imgur.com/MoJdkTp.png)
 
-Przebiegi zmiennych są ciągłe
+Przebiegi zmiennych są ciągłe, zmiany konfiguracji gładko przyspieszają i gładko hamują - nie ma "szarpnięcia" przy ruszaniu
 ### Węzeł `jint`, interpolacja liniowa
 ![Imgur](https://i.imgur.com/YXjy2wt.png)
 
-Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia podczas ruszania i hamowania
+Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia - "szarpnięcia" podczas ruszania i hamowania
 ### Węzeł `oint`, interpolacja wielomianowa
 ![Imgur](https://i.imgur.com/AB8pC2v.png)
 
-Przebiegi zmiennych są ciągłe
+Przebiegi zmiennych są ciągłe, zmiany konfiguracji gładko przyspieszają i gładko hamują - nie ma "szarpnięcia" przy ruszaniu
 ### Węzeł `oint`, interpolacja liniowa
 ![Imgur](https://i.imgur.com/CF8S2pm.png)
 
-Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia podczas ruszania i hamowania
+Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia - "szarpnięcia" podczas ruszania i hamowania
+
+### Wnioski
+
+Lepszym sposobem interpolacji w rzeczywistych robotach jest interpolacja wielomianowa, gdyż uwzględnia ona bezwładność fizycznego systemu: eliminuje "szarpnięcia" poprzez stopniowe zwiększanie i zmniejszanie przyspieszenia. Interpolacja liniowa zwiększa prędkość z zerowej do docelowej w ciągu jednego kroku pętli sterującej, co skutkuje dużymi przyspieszeniami, np dla kroku 0.05s i prędkości docelowej 0.1m/s przyspieszenie chwilowe wynosi 2m/s^2, a w następnym kroku już 0m/s^2, ponieważ prędkość jest stała w czasie ruchu.
