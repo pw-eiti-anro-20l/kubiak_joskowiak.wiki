@@ -60,3 +60,21 @@ węzeł `jint` publikuje:
 węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, publikuje
 1. pozycję i orientację końcówki robota na temat `/kdl_dkin/pose`
 2. marker z pozycją i orientacją końcówki robota na temat `/kdl_dkin/marker`
+
+## Testy
+### Węzeł `jint`, interpolacja wielomianowa
+![Imgur](https://i.imgur.com/MoJdkTp.png)
+
+Przebiegi zmiennych są ciągłe
+### Węzeł `jint`, interpolacja liniowa
+![Imgur](https://i.imgur.com/YXjy2wt.png)
+
+Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia podczas ruszania i hamowania
+### Węzeł `oint`, interpolacja wielomianowa
+![Imgur](https://i.imgur.com/AB8pC2v.png)
+
+Przebiegi zmiennych są ciągłe
+### Węzeł `oint`, interpolacja liniowa
+![Imgur](https://i.imgur.com/CF8S2pm.png)
+
+Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia podczas ruszania i hamowania
