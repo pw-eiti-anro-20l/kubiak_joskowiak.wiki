@@ -47,13 +47,13 @@ N - liczba powtórzeń figury
 res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa.
 t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka)
 
-przykład:
+Przykład:
 >`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1`
 
-Wykona 2 elipsy przybliżone 20 prostymi każda, z szybkością 0.1s na prostą.
+wykona 2 elipsy przybliżone 20 prostymi każda, z szybkością 0.1s na prostą.
 
 ## Schemat komunikacji
-![Imgur](https://i.imgur.com/7SxO1eq.png)
+![Imgur](https://i.imgur.com/19fw5hu.png)
 
 węzeł `ocmd` nie publikuje nic, tylko woła usługi węzła `oint`
 
@@ -64,6 +64,8 @@ węzeł `oint` publikuje:
 węzeł `inkin`:
 Subskrybuje `/oint/coordinate_system1_pose` skąd pobiera zadaną pozycję końcówki.
 Publikuje `/joint_states` gdzie wystawia stany stawów potrzebne do osiągnięcia zadanej pozycji.
+
+węzeł `kdl_dkin`:
 
 ## Testy
 ### Węzeł `jint`, interpolacja wielomianowa
