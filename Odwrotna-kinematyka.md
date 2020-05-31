@@ -51,7 +51,7 @@ przykład:
 >rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1
 
 ## Schemat komunikacji
-![Imgur](https://i.imgur.com/tyRiFq5.png)
+![Imgur](https://i.imgur.com/gkFKCln.png)
 
 węzeł `oint` publikuje:
 1. aktualną pozycję i obrót na temat `/oint/coordinate_system1_pose`
