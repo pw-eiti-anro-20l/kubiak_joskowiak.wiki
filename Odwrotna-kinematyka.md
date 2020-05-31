@@ -20,7 +20,7 @@ Przy uruchamianiu pliku `simulation.launch`, można na końcu komendy dodać par
 `roslaunch project5_inkin simulation.launch d1:=0.5 d3:=0.3`
 
 Pełna lista parametrów w [opisie pakietu project4_intpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
-----------------
+
 ## Usługi
 
 Komendy należy poprzedzić `rosservice call`
