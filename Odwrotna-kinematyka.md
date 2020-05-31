@@ -48,22 +48,21 @@ res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dl
 t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka)
 
 przykład:
->rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1
+>`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1`
+Wykona 2 elipsy przybliżone 20 prostymi każda, z szybkością 0.1s na prostą.
 
 ## Schemat komunikacji
 ![Imgur](https://i.imgur.com/gkFKCln.png)
+
+węzeł `ocmd` nie publikuje nic, tylko woła usługi węzła `oint`
 
 węzeł `oint` publikuje:
 1. aktualną pozycję i obrót na temat `/oint/coordinate_system1_pose`
 2. ścieżkę ruchu na temat `/oint/coordinate_system1_path`, które są czytane bezpośrednio przez rviz.
 
-węzeł `jint` publikuje:
-1. aktualną konfigurację robota na temat `/joint_states`
-2. ścieżkę ruchu końcówki robota na temat `/jint/end_effector_path`
-
-węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, publikuje
-1. pozycję i orientację końcówki robota na temat `/kdl_dkin/pose`
-2. marker z pozycją i orientacją końcówki robota na temat `/kdl_dkin/marker`
+węzeł `inkin`:
+Subskrybuje `/oint/coordinate_system1_pose` skąd pobiera zadaną pozycję końcówki.
+Publikuje `/joint_states` gdzie wystawia stany stawów potrzebne do osiągnięcia zadanej pozycji.
 
 ## Testy
 ### Węzeł `jint`, interpolacja wielomianowa
