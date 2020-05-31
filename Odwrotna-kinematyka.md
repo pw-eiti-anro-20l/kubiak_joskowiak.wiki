@@ -33,15 +33,25 @@ Uruchomienie pakietu powoduje uruchomienie X węzłów:
 
 ## Usługi
 
-Pakiet zapewnia usługi /oint_control_srv i /oint_clear_srv z [pakietu project4_interpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
-Do tego dołączone jest jeszcze jedna usługa:
-/ocmd_control_srv 
+Ten pakiet wprowadza jedną usługę związaną z węzłem ocmd:
+/ocmd_control_srv pozwalającą rysować dwie figury końcówką roboczą:
+1. część obwodu graniastosłupa
+2. elipsę
 
-## Wyprowadzenie wielomianu zadającego prędkość zmian konfiguracji i maksymalnego przyspieszenia
-![Imgur](https://i.imgur.com/n5UTXfK.png)
+Użycie:
+`rosservice call /ocmd_control_srv -- 'cube'/'ellipse' x y z a b c N res t`
+gdzie:
+x,y,z - pozycja środka figury
+a,b,c - parametry figury. Dla graniastosłupa są to długości odpowiednich boków. Dla elipsy a i b to długości półosi, c nieistotne.
+N - liczba powtórzeń figury
+res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa.
+t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka)
+
+przykład:
+>rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1
 
 ## Schemat komunikacji
-![Imgur](https://i.imgur.com/4ejHv40.png)
+![Imgur](https://i.imgur.com/tyRiFq5.png)
 
 węzeł `oint` publikuje:
 1. aktualną pozycję i obrót na temat `/oint/coordinate_system1_pose`
