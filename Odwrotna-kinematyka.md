@@ -49,10 +49,11 @@ t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcink
 
 przykład:
 >`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1`
+
 Wykona 2 elipsy przybliżone 20 prostymi każda, z szybkością 0.1s na prostą.
 
 ## Schemat komunikacji
-![Imgur](https://i.imgur.com/gkFKCln.png)
+![Imgur](https://i.imgur.com/7SxO1eq.png)
 
 węzeł `ocmd` nie publikuje nic, tylko woła usługi węzła `oint`
 
