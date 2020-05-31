@@ -62,8 +62,8 @@ węzeł `oint` publikuje:
 2. ścieżkę ruchu na temat `/oint/coordinate_system1_path`, które są czytane bezpośrednio przez rviz.
 
 węzeł `inkin`:
-Subskrybuje `/oint/coordinate_system1_pose` skąd pobiera zadaną pozycję końcówki.
-Publikuje `/joint_states` gdzie wystawia stany stawów potrzebne do osiągnięcia zadanej pozycji.
+1. Subskrybuje `/oint/coordinate_system1_pose` skąd pobiera zadaną pozycję końcówki.
+2. Publikuje `/joint_states` gdzie wystawia stany stawów potrzebne do osiągnięcia zadanej pozycji.
 
 węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, używany do testów, publikuje
 1. pozycję i orientację końcówki robota na temat `/kdl_dkin/pose`
