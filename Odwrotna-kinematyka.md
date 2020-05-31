@@ -1,4 +1,4 @@
-# project5_inkin
+# Kinematyka odwrotna - pakiet project5_inkin
 
 Pakiet zawiera dwa węzły: 
 1. `inkin.py` rozwiązujący zadanie odwrotnej kinematyki; 
