@@ -21,19 +21,21 @@ Przy uruchamianiu pliku `simulation.launch`, można na końcu komendy dodać par
 
 Pełna lista parametrów w [opisie pakietu project4_intpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
 
+### Węzły
+
+Uruchomienie pakietu powoduje uruchomienie X węzłów:
+1. `inkin` wykonujący odwrotną kinematykę robota
+2. `ocmd` pozwalający rysować figury
+3. `oint` z pakietu project4_intpol
+4. `kdl_dkin` z pakietu project3_dkin
+5. `robot_state_publisher`
+6. `rviz`
+
 ## Usługi
 
-Komendy należy poprzedzić `rosservice call`
-
-1. `/jint_control_srv -- 'quartic/linear' joint1 joint2 joint3 move_time accel_limit`, przykładowo
-   
-> `/jint_control_srv -- 'quartic' -0.1 -0.3 -0.2 3 0.5`
-2. /oint_control_srv -- 'quartic' x y z r p y move_time, przykładowo
-
-> `/oint_control_srv -- 'quartic' -0.5 -0.5 0.5 -1.57 0 0 5.0`
-3. `/jint_clear_srv` czyści wyświetlaną ścieżkę końcówki robota
-4. `/oint_clear_srv` czyści wyświetlaną ścieżkę początku układu współrzędnych
-
+Pakiet zapewnia usługi /oint_control_srv i /oint_clear_srv z [pakietu project4_interpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
+Do tego dołączone jest jeszcze jedna usługa:
+/ocmd_control_srv 
 
 ## Wyprowadzenie wielomianu zadającego prędkość zmian konfiguracji i maksymalnego przyspieszenia
 ![Imgur](https://i.imgur.com/n5UTXfK.png)
