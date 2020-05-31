@@ -65,26 +65,17 @@ węzeł `inkin`:
 Subskrybuje `/oint/coordinate_system1_pose` skąd pobiera zadaną pozycję końcówki.
 Publikuje `/joint_states` gdzie wystawia stany stawów potrzebne do osiągnięcia zadanej pozycji.
 
-węzeł `kdl_dkin`:
+węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, używany do testów, publikuje
+1. pozycję i orientację końcówki robota na temat `/kdl_dkin/pose`
+2. marker z pozycją i orientacją końcówki robota na temat `/kdl_dkin/marker`
 
 ## Testy
-### Węzeł `jint`, interpolacja wielomianowa
-![Imgur](https://i.imgur.com/MoJdkTp.png)
+### Prostopadłościan:
+![Imgur](https://i.imgur.com/Bx7e58s.png)
 
-Przebiegi zmiennych są ciągłe, zmiany konfiguracji gładko przyspieszają i gładko hamują - nie ma "szarpnięcia" przy ruszaniu
-### Węzeł `jint`, interpolacja liniowa
-![Imgur](https://i.imgur.com/YXjy2wt.png)
+Jak widać, odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać.
 
-Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia - "szarpnięcia" podczas ruszania i hamowania
-### Węzeł `oint`, interpolacja wielomianowa
-![Imgur](https://i.imgur.com/AB8pC2v.png)
+### Elipsa:
+![Imgur](https://i.imgur.com/3yMuabh.png)
 
-Przebiegi zmiennych są ciągłe, zmiany konfiguracji gładko przyspieszają i gładko hamują - nie ma "szarpnięcia" przy ruszaniu
-### Węzeł `oint`, interpolacja liniowa
-![Imgur](https://i.imgur.com/CF8S2pm.png)
-
-Przebiegi zmiennych są ciągłe, ale występują duże przyspieszenia - "szarpnięcia" podczas ruszania i hamowania
-
-### Wnioski
-
-Lepszym sposobem interpolacji w rzeczywistych robotach jest interpolacja wielomianowa, gdyż uwzględnia ona bezwładność fizycznego systemu: eliminuje "szarpnięcia" poprzez stopniowe zwiększanie i zmniejszanie przyspieszenia. Interpolacja liniowa zwiększa prędkość z zerowej do docelowej w ciągu jednego kroku pętli sterującej, co skutkuje dużymi przyspieszeniami, np dla kroku 0.05s i prędkości docelowej 0.1m/s przyspieszenie chwilowe wynosi 2m/s^2, a w następnym kroku już 0m/s^2, ponieważ prędkość jest stała w czasie ruchu.
+Jak widać, odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać.
