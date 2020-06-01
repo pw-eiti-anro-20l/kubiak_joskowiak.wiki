@@ -28,15 +28,15 @@ Uruchomienie pakietu powoduje uruchomienie 6 węzłów:
 2. `ocmd` pozwalający zadawać trajektorię końcówki roboczej
 3. `oint` z pakietu project4_intpol
 4. `kdl_dkin` z pakietu project3_dkin
-5. `robot_state_publisher` publikacji robota
-6. `rviz` do wizualizacji robota i trajektorii
+5. `robot_state_publisher` publikuje robota
+6. `rviz` służący do wizualizacji robota i trajektorii
 
 ## Usługi
 
 Ten pakiet wprowadza jedną usługę związaną z węzłem ocmd:
-/ocmd_control_srv pozwalającą rysować dwie figury końcówką roboczą:
-1. prostokąt
-2. elipsę
+/ocmd_control_srv pozwalającą na zadawanie dwóch trajektorii końcówki roboczej:
+1. prostokąta
+2. elipsy
 
 Użycie:
 `rosservice call /ocmd_control_srv -- 'rectangle'/'ellipse' x y z a b N res t`
