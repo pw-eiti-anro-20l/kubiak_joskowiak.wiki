@@ -1,12 +1,12 @@
 # pakiet project5_inkin
 
 Pakiet zawiera dwa węzły: 
-1. `inkin.py` rozwiązujący zadanie odwrotnej kinematyki; 
-2. `ocmd.py` umożliwiający wykonywanie figur pozycją zadaną końcówki.
+1. `inkin.py` rozwiązujący zadanie odwrotnej kinematyki.
+2. `ocmd.py` umożliwiający wykonywanie trajektorii końcówki robota.
 
 ## Instalacja i uruchamianie
 
-pakiet `project5_inkin` polega na pakietach `project3_dkin` i `project4_intpol`, należy pobrać oba pakiety i użyć komendy `catkin_make` w folderze `catkin_ws`.
+Pakiet `project5_inkin` wykorzystuje pakiety `project3_dkin` i `project4_intpol`. Należy pobrać oba pakiety i użyć komendy `catkin_make` w folderze `catkin_ws`.
 
 Aby uruchomić rviz i model należy użyć
 
@@ -19,32 +19,37 @@ Aby uruchomić rviz i model należy użyć
 Przy uruchamianiu pliku `simulation.launch`, można na końcu komendy dodać parametry opisujące wymiary robota, np.
 `roslaunch project5_inkin simulation.launch d1:=0.5 d3:=0.3`
 
-Pełna lista parametrów w [opisie pakietu project4_intpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
+Pełna lista parametrów znajduje się w [opisie pakietu project4_intpol](https://github.com/pw-eiti-anro-20l/kubiak_joskowiak/wiki/Interpolacja).
 
 ### Węzły
 
-Uruchomienie pakietu powoduje uruchomienie X węzłów:
+Uruchomienie pakietu powoduje uruchomienie 6 węzłów:
 1. `inkin` wykonujący odwrotną kinematykę robota
-2. `ocmd` pozwalający rysować figury
+2. `ocmd` pozwalający zadawać trajektorię końcówki roboczej
 3. `oint` z pakietu project4_intpol
 4. `kdl_dkin` z pakietu project3_dkin
-5. `robot_state_publisher`
-6. `rviz`
+5. `robot_state_publisher` publikacji robota
+6. `rviz` do wizualizacji robota i trajektorii
 
 ## Usługi
 
 Ten pakiet wprowadza jedną usługę związaną z węzłem ocmd:
 /ocmd_control_srv pozwalającą rysować dwie figury końcówką roboczą:
-1. część obwodu graniastosłupa
+1. prostokąt
 2. elipsę
 
 Użycie:
 `rosservice call /ocmd_control_srv -- 'cube'/'ellipse' x y z a b c N res t`
 gdzie:
+
 x,y,z - pozycja środka figury
+
 a,b,c - parametry figury. Dla graniastosłupa są to długości odpowiednich boków. Dla elipsy a i b to długości półosi, c nieistotne.
+
 N - liczba powtórzeń figury
+
 res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa.
+
 t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka)
 
 Przykład:
