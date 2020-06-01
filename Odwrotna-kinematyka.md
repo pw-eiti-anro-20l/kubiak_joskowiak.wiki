@@ -8,7 +8,7 @@ Pakiet zawiera dwa węzły:
 
 Pakiet `project5_inkin` wykorzystuje pakiety `project3_dkin` i `project4_intpol`. Należy pobrać oba pakiety i użyć komendy `catkin_make` w folderze `catkin_ws`.
 
-Aby uruchomić rviz i model należy użyć
+Aby uruchomić pakiet należy użyć komend:
 
 `roslaunch project5_inkin simulation.launch`
 
