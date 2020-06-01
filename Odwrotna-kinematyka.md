@@ -39,16 +39,15 @@ Ten pakiet wprowadza jedną usługę związaną z węzłem ocmd:
 2. elipsę
 
 Użycie:
-`rosservice call /ocmd_control_srv -- 'cube'/'ellipse' x y z a b c N res t`
+`rosservice call /ocmd_control_srv -- 'rectangle'/'ellipse' x y z a b N res t`
 gdzie:
 
 x,y,z - pozycja środka figury <br/>
-a,b,c - parametry figury.Dla graniastosłupa są to długości odpowiednich boków.
-Dla elipsy a i b to długości półosi, c nieistotne.  N - liczba powtórzeń figury
-
-res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa.
-
-t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka)
+a,b - parametry figury.Dla prostokąta są to długości odpowiednich boków.
+Dla elipsy a i b to długości półosi. <br/>
+N - liczba powtórzeń zadanej trajektorii. <br/>
+res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa. <br/>
+t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka).
 
 Przykład:
 >`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1`
@@ -73,12 +72,14 @@ węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, używany d
 2. marker z pozycją i orientacją końcówki robota na temat `/kdl_dkin/marker`
 
 ## Testy
-### Prostopadłościan:
-![Imgur](https://i.imgur.com/Bx7e58s.png)
+### Prostokąt:
+![Imgur](https://i.imgur.com/fGBOfJr.png)
+![Imgur](https://i.imgur.com/OKNvyLX.png)
 
-Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie bardzo widać.
+Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać. Można więc uznać, że są one jednakowe.
 
 ### Elipsa:
+![Imgur](https://i.imgur.com/Rh4NAgd.png)
 ![Imgur](https://i.imgur.com/3yMuabh.png)
 
-Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie bardzo widać.
+Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać. Można więc uznać, że są one jednakowe.
