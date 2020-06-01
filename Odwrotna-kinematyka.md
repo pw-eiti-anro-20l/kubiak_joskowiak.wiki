@@ -73,9 +73,9 @@ węzeł `kdl_dkin` odpowiada za śledzenie pozycji końcówki robota, używany d
 ### Prostopadłościan:
 ![Imgur](https://i.imgur.com/Bx7e58s.png)
 
-Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać, a przysięgam że na wykresie są obie.
+Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie bardzo widać.
 
 ### Elipsa:
 ![Imgur](https://i.imgur.com/3yMuabh.png)
 
-Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie widać, a przysięgam że na wykresie są obie.
+Jak widać odbiegów między pozycją publikowaną przez `oint` a pozycją końcówki wyliczaną przez `kdl_dkin` nie bardzo widać.
