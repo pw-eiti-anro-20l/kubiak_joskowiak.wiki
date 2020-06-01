@@ -49,7 +49,7 @@ res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dl
 t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka).
 
 Przykład:
->`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 0 2 20 0.1`
+>`rosservice call /ocmd_control_srv -- 'ellipse' 0.1 -0.1 0.1 0.05 0.1 2 20 0.1`
 
 wykona 2 elipsy przybliżone 20 prostymi każda, z szybkością 0.1s na prostą.
 
