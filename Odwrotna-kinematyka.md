@@ -43,8 +43,7 @@ Użycie:
 gdzie:
 
 x,y,z - pozycja środka figury <br/>
-a,b - parametry figury.Dla prostokąta są to długości odpowiednich boków.
-Dla elipsy a i b to długości półosi. <br/>
+a,b - parametry figury.Dla prostokąta są to długości odpowiednich boków, dla elipsy długości półosi. <br/>
 N - liczba powtórzeń zadanej trajektorii. <br/>
 res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa. <br/>
 t - czas wykonywania operacji cząstkowej (ruch wzdłuż jednej krawędzi/odcinka).
