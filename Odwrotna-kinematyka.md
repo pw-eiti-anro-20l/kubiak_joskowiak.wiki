@@ -42,11 +42,7 @@ Użycie:
 `rosservice call /ocmd_control_srv -- 'cube'/'ellipse' x y z a b c N res t`
 gdzie:
 
-x,y,z - pozycja środka figury
-
-a,b,c - parametry figury. Dla graniastosłupa są to długości odpowiednich boków. Dla elipsy a i b to długości półosi, c nieistotne.
-
-N - liczba powtórzeń figury
+x,y,z - pozycja środka figury  a,b,c - parametry figury. Dla graniastosłupa są to długości odpowiednich boków. Dla elipsy a i b to długości półosi, c nieistotne.  N - liczba powtórzeń figury
 
 res - Dla elipsy rozdzielczość przybliżenia elipsy ( 2pi/res ). Nieistotne dla graniastosłupa.
 
